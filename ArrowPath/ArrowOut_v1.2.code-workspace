@@ -1,0 +1,20 @@
+﻿{
+    "settings":  {
+                     "files.exclude":  {
+                                           "**/Obj":  true,
+                                           "**/.DS_Store":  true,
+                                           "**/Temp":  true,
+                                           "**/__MACOSX":  true,
+                                           "**/Library":  true,
+                                           "**/Logs":  true
+                                       }
+                 },
+    "folders":  [
+                    {
+                        "path":  "..\\ArrowOut_version1.2\\ArrowOut"
+                    },
+                    {
+                        "path":  "..\\tools"
+                    }
+                ]
+}
